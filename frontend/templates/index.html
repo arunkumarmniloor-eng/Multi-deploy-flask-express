@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>hey its the THOR</p>
+      {% for name in data %}
+         <p>{{names}}</p>
+      {% endfor %}
+        
+    #print values using a loop from dictionary using jinja
+    {% for key,value in env.items() %}
+      <p>{{key}}: {{value}}</p>
+    {% endfor %}
+
+
+</body>
+<style>
+    body{
+        background-color: black;
+        color: gold; 
+    }
+</style>
+</html>
